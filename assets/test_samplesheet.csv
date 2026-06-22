@@ -1,0 +1,3 @@
+sample,condition,r1,r2
+CS1,Control,data/test/CS1_R1_test.fastq.gz,data/test/CS1_R2_test.fastq.gz
+

@@ -1,0 +1,3 @@
+sample,condition,r1,r2
+HC,Control,tests/data/HC_R1.fastq.gz,tests/data/HC_R2.fastq.gz
+UC,Disease,tests/data/UC_R1.fastq.gz,tests/data/UC_R2.fastq.gz

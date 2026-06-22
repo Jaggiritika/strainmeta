@@ -1,0 +1,18 @@
+[2026-06-16 20:04:42,364] multiqc.core.version_check                         [WARNING]  MultiQC Version v1.35 now available!
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/CS1_R1_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/CS1_R2_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/CS2_R1_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/CS2_R2_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/CS3_R1_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/CS3_R2_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/CS4_R1_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/CS4_R2_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/DS1_R1_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/DS1_R2_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/DS2_R1_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/DS2_R2_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/DS3_R1_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/DS3_R2_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/DS4_R1_trimmed_fastqc.zip
+[2026-06-16 20:04:42,365] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/trimmed/DS4_R2_trimmed_fastqc.zip
+[2026-06-16 20:04:42,535] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 16 reports

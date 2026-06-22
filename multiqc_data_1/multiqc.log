@@ -1,0 +1,19 @@
+[2026-06-16 20:07:26,174] multiqc.core.version_check                         [WARNING]  MultiQC Version v1.35 now available!
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/CS1_S324_L007_R1_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/CS1_S324_L007_R2_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/CS2_S325_L007_R1_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/CS2_S325_L007_R2_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/CS3_S326_L007_R1_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/CS3_S326_L007_R2_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/CS4_S327_L007_R1_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/CS4_S327_L007_R2_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/DS1_S328_L007_R1_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/DS1_S328_L007_R2_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/DS2_S329_L007_R1_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/DS2_S329_L007_R2_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/DS3_S330_L007_R1_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/DS3_S330_L007_R2_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/DS4_S331_L007_R1_001_fastqc.zip
+[2026-06-16 20:07:26,175] multiqc.core.file_search                           [INFO   ]  Search path: /home/anshu/rj/strainmeta/results/fastqc/raw/DS4_S331_L007_R2_001_fastqc.zip
+[2026-06-16 20:07:26,358] multiqc.modules.fastqc.fastqc                      [INFO   ]  Found 16 reports
+[2026-06-16 20:07:26,449] multiqc.core.write_results                         [INFO   ]  Existing reports found, adding suffix to filenames. Use '--force' to overwrite.

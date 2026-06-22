@@ -1,0 +1,75 @@
+Jun-19 11:49:04.286 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -profile conda -resume
+Jun-19 11:49:04.413 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.1
+Jun-19 11:49:04.429 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/anshu/.nextflow/plugins; core-plugins: nf-amazon@3.9.1,nf-azure@1.22.3,nf-cloudcache@0.6.0,nf-codecommit@0.5.2,nf-console@1.3.0,nf-google@1.27.2,nf-k8s@1.5.2,nf-seqera@0.19.1,nf-tower@1.27.0,nf-wave@1.20.0
+Jun-19 11:49:04.445 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Jun-19 11:49:04.445 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Jun-19 11:49:04.447 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Jun-19 11:49:04.458 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Jun-19 11:49:04.570 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Jun-19 11:49:04.574 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Jun-19 11:49:04.601 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/anshu/rj/strainmeta/nextflow.config
+Jun-19 11:49:04.603 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/anshu/rj/strainmeta/nextflow.config
+Jun-19 11:49:04.607 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Jun-19 11:49:04.624 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `conda`
+Jun-19 11:49:04.951 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [conda]
+Jun-19 11:49:04.973 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Jun-19 11:49:04.973 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Jun-19 11:49:04.986 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/anshu/.nextflow/secrets/store.json
+Jun-19 11:49:04.989 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@23f3da8b] - activable => nextflow.secret.LocalSecretsProvider@23f3da8b
+Jun-19 11:49:04.999 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [admiring_agnesi] - revision: 26e282d4f0
+Jun-19 11:49:05.077 [main] DEBUG nextflow.Session - Session UUID: 05425cef-f37e-41d5-94e2-e399f6a27ef4
+Jun-19 11:49:05.077 [main] DEBUG nextflow.Session - Run name: admiring_agnesi
+Jun-19 11:49:05.077 [main] DEBUG nextflow.Session - Executor pool size: 128
+Jun-19 11:49:05.083 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Jun-19 11:49:05.088 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Jun-19 11:49:05.104 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.04.1 build 12112
+  Created: 11-05-2026 13:29 UTC 
+  System: Linux 6.8.0-87-generic
+  Runtime: Groovy 4.0.31 on OpenJDK 64-Bit Server VM 17.0.10+7
+  Encoding: UTF-8 (UTF-8)
+  Process: 575702@imtech [127.0.1.1]
+  CPUs: 128 - Mem: 754.6 GB (156.1 GB) - Swap: 8 GB (7.8 GB)
+Jun-19 11:49:05.138 [main] DEBUG nextflow.Session - Work-dir: /home/anshu/rj/strainmeta/work [ext2/ext3]
+Jun-19 11:49:05.138 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/anshu/rj/strainmeta/bin
+Jun-19 11:49:05.143 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Jun-19 11:49:05.150 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Jun-19 11:49:05.152 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Jun-19 11:49:05.181 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Jun-19 11:49:05.189 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 129; maxThreads: 1000
+Jun-19 11:49:05.224 [main] ERROR nextflow.cli.Launcher - Can't open cache DB: /home/anshu/rj/strainmeta/.nextflow/cache/05425cef-f37e-41d5-94e2-e399f6a27ef4/db
+
+Nextflow needs to be executed in a shared file system that supports file locks.
+Alternatively, you can run it in a local directory and specify the shared work
+directory by using the `-w` command line option.
+java.io.IOException: Can't open cache DB: /home/anshu/rj/strainmeta/.nextflow/cache/05425cef-f37e-41d5-94e2-e399f6a27ef4/db
+
+Nextflow needs to be executed in a shared file system that supports file locks.
+Alternatively, you can run it in a local directory and specify the shared work
+directory by using the `-w` command line option.
+	at nextflow.cache.DefaultCacheStore.openDb(DefaultCacheStore.groovy:98)
+	at nextflow.cache.DefaultCacheStore.open(DefaultCacheStore.groovy:105)
+	at nextflow.cache.DefaultCacheStore.open(DefaultCacheStore.groovy)
+	at nextflow.cache.CacheDB.open(CacheDB.groovy:58)
+	at nextflow.Session.init(Session.groovy:480)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:119)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:442)
+	at nextflow.cli.Launcher.run(Launcher.groovy:526)
+	at nextflow.cli.Launcher.main(Launcher.groovy:686)
+Caused by: java.io.IOException: No space left on device
+	at java.base/sun.nio.ch.FileDispatcherImpl.writev0(Native Method)
+	at java.base/sun.nio.ch.FileDispatcherImpl.writev(FileDispatcherImpl.java:74)
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:217)
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:160)
+	at java.base/sun.nio.ch.FileChannelImpl.write(FileChannelImpl.java:317)
+	at java.base/java.nio.channels.FileChannel.write(FileChannel.java:436)
+	at org.iq80.leveldb.table.TableBuilder.writeBlock(TableBuilder.java:199)
+	at org.iq80.leveldb.table.TableBuilder.flush(TableBuilder.java:162)
+	at org.iq80.leveldb.table.TableBuilder.add(TableBuilder.java:148)
+	at org.iq80.leveldb.impl.DbImpl.buildTable(DbImpl.java:993)
+	at org.iq80.leveldb.impl.DbImpl.writeLevel0Table(DbImpl.java:954)
+	at org.iq80.leveldb.impl.DbImpl.recoverLogFile(DbImpl.java:566)
+	at org.iq80.leveldb.impl.DbImpl.<init>(DbImpl.java:211)
+	at org.iq80.leveldb.impl.Iq80DBFactory.open(Iq80DBFactory.java:83)
+	at nextflow.cache.DefaultCacheStore.openDb(DefaultCacheStore.groovy:77)
+	... 8 common frames omitted

@@ -1,0 +1,10 @@
+sample,condition,r1,r2
+CS1,Control,data/real_sanket_data/CS1_S324_L007_R1_001.fastq.gz,data/real_sanket_data/CS1_S324_L007_R2_001.fastq.gz
+CS2,Control,data/real_sanket_data/CS2_S325_L007_R1_001.fastq.gz,data/real_sanket_data/CS2_S325_L007_R2_001.fastq.gz
+CS3,Control,data/real_sanket_data/CS3_S326_L007_R1_001.fastq.gz,data/real_sanket_data/CS3_S326_L007_R2_001.fastq.gz
+CS4,Control,data/real_sanket_data/CS4_S327_L007_R1_001.fastq.gz,data/real_sanket_data/CS4_S327_L007_R2_001.fastq.gz
+
+DS1,Disease,data/real_sanket_data/DS1_S328_L007_R1_001.fastq.gz,data/real_sanket_data/DS1_S328_L007_R2_001.fastq.gz
+DS2,Disease,data/real_sanket_data/DS2_S329_L007_R1_001.fastq.gz,data/real_sanket_data/DS2_S329_L007_R2_001.fastq.gz
+DS3,Disease,data/real_sanket_data/DS3_S330_L007_R1_001.fastq.gz,data/real_sanket_data/DS3_S330_L007_R2_001.fastq.gz
+DS4,Disease,data/real_sanket_data/DS4_S331_L007_R1_001.fastq.gz,data/real_sanket_data/DS4_S331_L007_R2_001.fastq.gz

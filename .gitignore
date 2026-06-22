@@ -1,0 +1,6 @@
+work/
+results/
+.nextflow*/
+backup/
+databases/
+data

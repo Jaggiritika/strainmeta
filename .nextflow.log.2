@@ -1,0 +1,141 @@
+Jun-19 12:19:24.741 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf -profile conda --input assets/test_samplesheet.csv
+Jun-19 12:19:24.820 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 26.04.1
+Jun-19 12:19:24.837 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/anshu/.nextflow/plugins; core-plugins: nf-amazon@3.9.1,nf-azure@1.22.3,nf-cloudcache@0.6.0,nf-codecommit@0.5.2,nf-console@1.3.0,nf-google@1.27.2,nf-k8s@1.5.2,nf-seqera@0.19.1,nf-tower@1.27.0,nf-wave@1.20.0
+Jun-19 12:19:24.852 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Jun-19 12:19:24.852 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Jun-19 12:19:24.854 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.14.1 in 'deployment' mode
+Jun-19 12:19:24.865 [main] DEBUG nextflow.util.RetryConfig - Missing nextflow session - using default retry config
+Jun-19 12:19:24.961 [main] DEBUG nextflow.plugin.PluginUpdater - Using plugin repository: HttpPluginRepository [registry]; url=https://registry.nextflow.io/api
+Jun-19 12:19:24.967 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Jun-19 12:19:24.996 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/anshu/rj/strainmeta/nextflow.config
+Jun-19 12:19:24.997 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/anshu/rj/strainmeta/nextflow.config
+Jun-19 12:19:25.001 [main] DEBUG nextflow.config.ConfigParserFactory - Using config parser v2
+Jun-19 12:19:25.014 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `conda`
+Jun-19 12:19:25.311 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [conda]
+Jun-19 12:19:25.348 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Jun-19 12:19:25.348 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Jun-19 12:19:25.362 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/anshu/.nextflow/secrets/store.json
+Jun-19 12:19:25.364 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@75d982d3] - activable => nextflow.secret.LocalSecretsProvider@75d982d3
+Jun-19 12:19:25.376 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [compassionate_gilbert] - revision: 26e282d4f0
+Jun-19 12:19:25.458 [main] DEBUG nextflow.Session - Session UUID: 6be8a028-79d8-49dc-ac18-4918b98bbfa3
+Jun-19 12:19:25.459 [main] DEBUG nextflow.Session - Run name: compassionate_gilbert
+Jun-19 12:19:25.459 [main] DEBUG nextflow.Session - Executor pool size: 128
+Jun-19 12:19:25.465 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Jun-19 12:19:25.471 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Jun-19 12:19:25.486 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 26.04.1 build 12112
+  Created: 11-05-2026 13:29 UTC 
+  System: Linux 6.8.0-87-generic
+  Runtime: Groovy 4.0.31 on OpenJDK 64-Bit Server VM 17.0.10+7
+  Encoding: UTF-8 (UTF-8)
+  Process: 577979@imtech [127.0.1.1]
+  CPUs: 128 - Mem: 754.6 GB (153.3 GB) - Swap: 8 GB (7.8 GB)
+Jun-19 12:19:25.505 [main] DEBUG nextflow.Session - Work-dir: /home/anshu/rj/strainmeta/work [ext2/ext3]
+Jun-19 12:19:25.506 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/anshu/rj/strainmeta/bin
+Jun-19 12:19:25.518 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Jun-19 12:19:25.529 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Jun-19 12:19:25.531 [main] DEBUG nextflow.Session - Observer factory (v2): DefaultObserverFactory
+Jun-19 12:19:25.565 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Jun-19 12:19:25.573 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 129; maxThreads: 1000
+Jun-19 12:19:25.622 [main] DEBUG nextflow.Session - Session start
+Jun-19 12:19:25.627 [main] DEBUG nextflow.script.ScriptLoaderFactory - Using script parser v2
+Jun-19 12:19:26.093 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Jun-19 12:19:26.287 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.288 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.294 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Jun-19 12:19:26.298 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=128; memory=754.6 GB; capacity=128; pollInterval=100ms; dumpInterval=5m
+Jun-19 12:19:26.300 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Jun-19 12:19:26.327 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FASTQC_RAW': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.353 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.353 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.354 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FASTP': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.359 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.359 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.361 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FASTQC_TRIMMED': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.364 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.364 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.366 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'HOST_REMOVAL': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.370 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.370 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.371 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'KRAKEN2': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.377 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.377 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.377 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'BRACKEN': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.380 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.380 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.381 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'BRACKEN_STANDARDIZE': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.384 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.384 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.386 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'METAPHLAN': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.399 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: null
+Jun-19 12:19:26.399 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Jun-19 12:19:26.400 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'KAIJU': maxForks=0; fair=false; array=0
+Jun-19 12:19:26.404 [main] DEBUG nextflow.Session - Process names: FASTQC, FASTQC_RAW, KAIJU, BRACKEN_STANDARDIZE, HOST_REMOVAL, METAPHLAN, FASTP, FASTQC_TRIMMED, BRACKEN, KRAKEN2
+Jun-19 12:19:26.406 [main] DEBUG nextflow.Session - Igniting dataflow network (13)
+Jun-19 12:19:26.410 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FASTQC_RAW
+Jun-19 12:19:26.410 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FASTP
+Jun-19 12:19:26.411 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FASTQC_TRIMMED
+Jun-19 12:19:26.412 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > HOST_REMOVAL
+Jun-19 12:19:26.412 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > KRAKEN2
+Jun-19 12:19:26.412 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > BRACKEN
+Jun-19 12:19:26.412 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > BRACKEN_STANDARDIZE
+Jun-19 12:19:26.413 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > METAPHLAN
+Jun-19 12:19:26.413 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > KAIJU
+Jun-19 12:19:26.413 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  _nf_script_f1a8b9336450cbb1: /home/anshu/rj/strainmeta/modules/local/host_removal.nf
+  _nf_script_2b23f7fd415a7ec5: /home/anshu/rj/strainmeta/modules/local/kaiju.nf
+  _nf_script_982c6ef933dde925: /home/anshu/rj/strainmeta/modules/local/kraken2.nf
+  _nf_script_ae12d5d2ecfa9228: /home/anshu/rj/strainmeta/modules/local/fastp.nf
+  _nf_script_05dfa8f9dfd49e4e: /home/anshu/rj/strainmeta/modules/local/bracken.nf
+  _nf_script_75c4dd53b4a2aa87: /home/anshu/rj/strainmeta/modules/local/fastqc_trimmed.nf
+  Main: /home/anshu/rj/strainmeta/main.nf
+  _nf_script_752f753234b678d5: /home/anshu/rj/strainmeta/modules/local/fastqc_raw.nf
+  _nf_script_0e73503528a17d45: /home/anshu/rj/strainmeta/modules/local/bracken_standardize.nf
+  _nf_script_699d66dc5c02c93c: /home/anshu/rj/strainmeta/modules/local/metaphlan.nf
+Jun-19 12:19:26.413 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Jun-19 12:19:26.413 [main] DEBUG nextflow.Session - Session await
+Jun-19 12:19:26.500 [Actor Thread 24] DEBUG nextflow.conda.CondaCache - mamba found local env for environment=bioconda::fastqc=0.12.1; path=/home/anshu/rj/strainmeta/work/conda/env-49dea791c31ead673ed2e341e1c6d206
+Jun-19 12:19:26.500 [Actor Thread 25] DEBUG nextflow.conda.CondaCache - mamba found local env for environment=bioconda::fastp=0.23.4; path=/home/anshu/rj/strainmeta/work/conda/env-fdef213643f7061852dd3132792adb53
+Jun-19 12:19:26.556 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:26.558 [Task submitter] INFO  nextflow.Session - [f7/0c082f] Submitted process > FASTQC_RAW (CS1_Control)
+Jun-19 12:19:26.566 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:26.567 [Task submitter] INFO  nextflow.Session - [b4/fe845f] Submitted process > FASTP (CS1_Control)
+Jun-19 12:19:28.577 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: FASTP (CS1_Control); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/b4/fe845fec089c4e8ccc4a400e7ba2fb]
+Jun-19 12:19:28.578 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Jun-19 12:19:28.622 [TaskFinalizer-1] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=384; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Jun-19 12:19:28.622 [Actor Thread 34] DEBUG nextflow.conda.CondaCache - mamba found local env for environment=bioconda::bowtie2=2.5.4; path=/home/anshu/rj/strainmeta/work/conda/env-0cb56a1d4ec38748313caff826628134
+Jun-19 12:19:28.628 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:28.629 [Task submitter] INFO  nextflow.Session - [43/1690d8] Submitted process > FASTQC_TRIMMED (CS1_Control)
+Jun-19 12:19:28.634 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:28.635 [Task submitter] INFO  nextflow.Session - [f2/6be04f] Submitted process > HOST_REMOVAL (CS1_Control)
+Jun-19 12:19:29.851 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: FASTQC_RAW (CS1_Control); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/f7/0c082ffc6e70c7d2f2f4a8b14dc910]
+Jun-19 12:19:31.895 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 3; name: FASTQC_TRIMMED (CS1_Control); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/43/1690d8939a51ddbd3cbcbfc09e07ad]
+Jun-19 12:19:34.572 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 4; name: HOST_REMOVAL (CS1_Control); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/f2/6be04f3aba019df27957e5e5910095]
+Jun-19 12:19:34.592 [Actor Thread 57] DEBUG nextflow.conda.CondaCache - mamba found local env for environment=bioconda::kraken2=2.17.1; path=/home/anshu/rj/strainmeta/work/conda/env-db82deaa74e06be128fb65a490b7099d
+Jun-19 12:19:34.592 [Actor Thread 58] DEBUG nextflow.conda.CondaCache - mamba found local env for environment=bioconda::metaphlan=4.2.4; path=/home/anshu/rj/strainmeta/work/conda/env-884ce06798501fc174418ae316ff5820
+Jun-19 12:19:34.602 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:34.603 [Task submitter] INFO  nextflow.Session - [2f/488881] Submitted process > KRAKEN2 (CS1_Control)
+Jun-19 12:19:34.607 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:34.608 [Task submitter] INFO  nextflow.Session - [52/037739] Submitted process > METAPHLAN (CS1_Control)
+Jun-19 12:19:56.234 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 5; name: KRAKEN2 (CS1_Control); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/2f/48888118849cfd39397857f15853ef]
+Jun-19 12:19:56.249 [Actor Thread 77] DEBUG nextflow.conda.CondaCache - mamba found local env for environment=bioconda::bracken=3.1; path=/home/anshu/rj/strainmeta/work/conda/env-e1ff788c78cbb112f91638b0c9eb21e1
+Jun-19 12:19:56.250 [Actor Thread 78] DEBUG nextflow.conda.CondaCache - mamba found local env for environment=bioconda::kaiju=1.10.1; path=/home/anshu/rj/strainmeta/work/conda/env-f17e72e0cca7e4942f384c40dd9b5ac1
+Jun-19 12:19:56.256 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:56.256 [Task submitter] INFO  nextflow.Session - [50/740149] Submitted process > BRACKEN (CS1_Control)
+Jun-19 12:19:56.260 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:56.261 [Task submitter] INFO  nextflow.Session - [9f/015aab] Submitted process > KAIJU (CS1_Control)
+Jun-19 12:19:57.496 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 8; name: BRACKEN (CS1_Control); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/50/7401496c0f619f125413291cf3250d]
+Jun-19 12:19:57.513 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Jun-19 12:19:57.514 [Task submitter] INFO  nextflow.Session - [fa/666832] Submitted process > BRACKEN_STANDARDIZE (1)
+Jun-19 12:19:57.540 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 9; name: BRACKEN_STANDARDIZE (1); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/fa/666832568e35f865cb9d1346a7ff98]
+Jun-19 12:22:17.561 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 6; name: METAPHLAN (CS1_Control); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/52/03773989aa2e2aa7f0128f44ab8c95]
+Jun-19 12:22:52.355 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 7; name: KAIJU (CS1_Control); status: COMPLETED; exit: 0; error: -; workDir: /home/anshu/rj/strainmeta/work/9f/015aab36b9c6e1e86032163f71b225]
+Jun-19 12:22:52.364 [main] DEBUG nextflow.Session - Session await > all processes finished
+Jun-19 12:22:52.456 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Jun-19 12:22:52.457 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Jun-19 12:22:52.464 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'TaskFinalizer' shutdown completed (hard=false)
+Jun-19 12:22:52.465 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'PublishDir' shutdown completed (hard=false)
+Jun-19 12:22:52.474 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=9; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=2h 1m 47s; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=3; peakCpus=48; peakMemory=64 GB; ]
+Jun-19 12:22:52.670 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Jun-19 12:22:52.681 [main] DEBUG nextflow.util.ThreadPoolManager - Thread pool 'FileTransfer' shutdown completed (hard=false)
+Jun-19 12:22:52.682 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

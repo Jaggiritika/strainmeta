@@ -1,0 +1,17 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	CS1_S324_L007_R1_001	/home/anshu/rj/strainmeta/results/fastqc/raw/CS1_S324_L007_R1_001_fastqc.zip
+FastQC	all_sections	CS1_S324_L007_R2_001	/home/anshu/rj/strainmeta/results/fastqc/raw/CS1_S324_L007_R2_001_fastqc.zip
+FastQC	all_sections	CS2_S325_L007_R1_001	/home/anshu/rj/strainmeta/results/fastqc/raw/CS2_S325_L007_R1_001_fastqc.zip
+FastQC	all_sections	CS2_S325_L007_R2_001	/home/anshu/rj/strainmeta/results/fastqc/raw/CS2_S325_L007_R2_001_fastqc.zip
+FastQC	all_sections	CS3_S326_L007_R1_001	/home/anshu/rj/strainmeta/results/fastqc/raw/CS3_S326_L007_R1_001_fastqc.zip
+FastQC	all_sections	CS3_S326_L007_R2_001	/home/anshu/rj/strainmeta/results/fastqc/raw/CS3_S326_L007_R2_001_fastqc.zip
+FastQC	all_sections	CS4_S327_L007_R1_001	/home/anshu/rj/strainmeta/results/fastqc/raw/CS4_S327_L007_R1_001_fastqc.zip
+FastQC	all_sections	CS4_S327_L007_R2_001	/home/anshu/rj/strainmeta/results/fastqc/raw/CS4_S327_L007_R2_001_fastqc.zip
+FastQC	all_sections	DS1_S328_L007_R1_001	/home/anshu/rj/strainmeta/results/fastqc/raw/DS1_S328_L007_R1_001_fastqc.zip
+FastQC	all_sections	DS1_S328_L007_R2_001	/home/anshu/rj/strainmeta/results/fastqc/raw/DS1_S328_L007_R2_001_fastqc.zip
+FastQC	all_sections	DS2_S329_L007_R1_001	/home/anshu/rj/strainmeta/results/fastqc/raw/DS2_S329_L007_R1_001_fastqc.zip
+FastQC	all_sections	DS2_S329_L007_R2_001	/home/anshu/rj/strainmeta/results/fastqc/raw/DS2_S329_L007_R2_001_fastqc.zip
+FastQC	all_sections	DS3_S330_L007_R1_001	/home/anshu/rj/strainmeta/results/fastqc/raw/DS3_S330_L007_R1_001_fastqc.zip
+FastQC	all_sections	DS3_S330_L007_R2_001	/home/anshu/rj/strainmeta/results/fastqc/raw/DS3_S330_L007_R2_001_fastqc.zip
+FastQC	all_sections	DS4_S331_L007_R1_001	/home/anshu/rj/strainmeta/results/fastqc/raw/DS4_S331_L007_R1_001_fastqc.zip
+FastQC	all_sections	DS4_S331_L007_R2_001	/home/anshu/rj/strainmeta/results/fastqc/raw/DS4_S331_L007_R2_001_fastqc.zip

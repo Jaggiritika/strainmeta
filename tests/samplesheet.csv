@@ -1,0 +1,2 @@
+sample,condition,r1,r2
+test1,control,tests/data/test_R1.fastq.gz,tests/data/test_R2.fastq.gz
